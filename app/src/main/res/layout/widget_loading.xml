@@ -1,0 +1,7 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#242A3D">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:padding="8dp" android:scaleType="fitCenter" android:src="@drawable/mimo_widget_preview"
+        android:contentDescription="@string/widget_description" />
+</FrameLayout>

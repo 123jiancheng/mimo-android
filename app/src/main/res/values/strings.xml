@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MIMO</string>
+    <string name="widget_description">MIMO，记录心情</string>
+    <style name="Theme.Mimo" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#10131E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#C5B4EE</item>
+    </style>
+    <style name="Theme.Mimo.QuickMood" parent="Theme.Mimo">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

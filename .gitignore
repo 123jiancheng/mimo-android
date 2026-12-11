@@ -1,0 +1,27 @@
+# Local secrets and user data
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.db
+*.db-shm
+*.db-wal
+mimo-records.json
+
+# Local build and preview output
+.gradle/
+.idea/
+build/
+MIMO-*预览.png
+
+# Private project materials
+/AGENTS.md
+/MIMO-产品设计.md
+/MIMO-Android开发计划.md
+/MIMO-原型.html
+
+# Local distribution outputs
+*.apk
+*.aab
+*.hprof
